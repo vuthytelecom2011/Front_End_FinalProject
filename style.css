@@ -4,6 +4,9 @@
     margin: 0;
     font-family: sans-serif;
 }
+html{
+    scroll-behavior: smooth;
+}
 /*============Navbar============= */
 .navbar {
     width: 100%;
