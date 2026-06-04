@@ -1,0 +1,257 @@
+* {
+    padding: 0;
+    box-sizing: border-box;
+    margin: 0;
+    font-family: sans-serif;
+}
+/*============Navbar============= */
+.navbar {
+    width: 100%;
+    background-color: white;
+    justify-content: space-between;
+    display: flex;
+    align-items: center;
+    padding: 10px 50px;
+    border-bottom: 1px solid gray;
+    position: sticky;
+    top: 0;
+    /* z-index: ស្រទាប់ */
+    z-index: 10;
+    /* height: 200px:នៅក្នុង Navbar មិនប្រើប្រាស់​កម្ពស់ទេ​គឺប្រើប្រាសwidthដើម្បីឱ្យរីកតាម Broswer */
+}
+/* --------------Logo--------------------------- */
+.navbar .logo a {
+    font-family: sans-serif;
+    font-size: 30px;
+    color: black;
+    /* text-decoration:none បំបាត់បន្ទាត់ខាងក្រោម */
+    text-decoration: none;
+    /* font-weight:bold ធ្វើឱ្យអក្សរឌិតធំ */
+    font-weight: bold;
+    /* text-transform: Uppercase ធ្វើឱ្យអក្សរធំទាំងអស់ */
+    text-transform: uppercase;
+    /* letter-spacing: ដកគម្លាតតួអក្សរ១ ទៅតួរអក្សរ១ទៀត */
+    letter-spacing: 2px;
+}
+/*--------------------------Menu---------------*/
+.navbar .menu {
+    display: flex;
+    gap: 12px;
+    /* list-style: none ; បំបាត់ សញ្ញា "." */
+    list-style: none;
+    align-items: center;
+}
+.navbar .menu li a {
+    text-decoration: none;
+    color: black;
+    font-family: sans-serif;
+    transition: all 0.3s;
+}
+.navbar .menu li a :hover {
+    color: rgb(125, 124, 124);
+}
+/*----------------Right--------------- */
+.navbar .right {
+    gap: 10px;
+    display: flex;
+    align-items: center;
+}
+.navbar .right .btn button {
+    padding: 10px 28px;
+    background-color: blue;
+    color: white;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+    transition: all 0.3s
+}
+.navbar .right .btn button :hover {
+    color: rgb(77, 76, 76);
+    background-color: transparent;
+    color: black;
+    /* Outline: ដូចគ្នាទៅនឹង Border ដែរប៉ុន្តែ Outline មិនស៊ី Space ទេ */
+    outline: 1px solid black;
+
+}
+/* ==============hero============== */
+.hero {
+    width: 100%;
+    height: 100vh;
+    background-color: rgb(220, 211, 170);
+    /* display: flex ឱ្យដូរទិសដៅ មកជួរដេក */
+    display: flex;
+    flex-direction: column;
+    /* justify-content:គិតពីឆ្វេងទៅស្តាំ (កណ្តាល) នៅពេលប្រើ flex-direction ឱ្យគិតពីលើចុះក្រោមវិញ */
+    justify-content: center;
+    align-items: center;
+}
+.hero img {
+    width: 70%;
+    height: 90%;
+    object-fit: contain;
+}
+/*-------------------btn------------------*/
+.hero .btn button {
+    padding: 10px 28px;
+    background-color: black;
+    border-radius: 7px;
+    color: white;
+    border: none;
+    transition: all 0.3s;
+    cursor: pointer;
+}
+.hero .btn button :hover {
+    background-color: rgb(72, 69, 69);
+}
+/* ================ Product ======================= */
+.product {
+    padding: 0px 50px;
+    /* height: 200px; */
+    width: 100%;
+    /* background-color: red; */
+    margin-top: 100px;
+}
+/* ----- Pro-title------------*/
+.product .pro-title {
+    text-align: center;
+}
+.product .pro-title h3 {
+    font-size: 32px;
+    font-family: sans-serif;
+}
+.product .pro-title p {
+    /* margin-top: 7px;
+    background-color: blue; */
+    width: 50%;
+    /* Margin: auto : អោយអត្ថបទរត់ចំកណ្តាល */
+    margin: 7px auto;
+    font-size: 14px;
+    font-family: sans-serif;
+    /* text-align: center; */
+}
+/* ------------- pro-box------------- */
+.product .pro-box {
+    width: 100%;
+    /* height: 100px; */
+    /* background-color: blue; */
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    /* grid-template-columns: 25% 25% 25% 25%; */
+    gap: 10px;
+    margin-top: 19px;
+}
+.product .pro-box .box {
+    background-color: white;
+    border: 1px solid;
+    padding: 20px;
+    border-radius: 5px;
+    padding: 20px;
+}
+/* ---------image------------ */
+.product .pro-box .box .image {
+    width: 100%;
+    height: 300px;
+}
+.product .pro-box .box .image img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    transition: all 0.3s;
+    cursor: pointer;
+}
+.product .pro-box .box .image img:hover {
+    transform: scale(1.1);
+}
+/* --------------title---------------------- */
+.product .pro-box .box .title {
+}
+.product .pro-box .box .title h5 {
+    font-size: 30px;
+}
+.product .pro-box .box .title p {
+    font-size: 17px;
+    margin-top: 4px;
+}
+/* ----------------btn---------------------------- */
+.product .pro-box .box .title .btn button {
+    padding: 12px 0px;
+    width: 100%;
+    font-size: 14px;
+    border: none;
+    background-color: blueviolet;
+    color: white;
+    border-radius: 4px;
+    transition: all 0.3s;
+    cursor: pointer;
+    margin-top: 15px;
+}
+.product .pro-box .box .title .btn button:hover {
+    background-color: rgb(36, 36, 36);
+}
+/* =========== Footer================== */
+footer{
+margin-top: 50px;
+text-align: center;
+background-color: black;
+padding: 15px;
+}
+footer a{
+    margin-right: 5px;
+    text-decoration:none;
+    color: white;
+}
+/* ========= Responsive============ */
+@media (max-width:1200px) {
+    .product .pro-box {
+        grid-template-columns: 1fr 1fr 1fr;
+    }
+}
+/* 1000px */
+@media(max-width:1000px) {
+    .product .pro-box {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+@media (max-width: 768px) {
+    .navbar {
+        justify-content: center;
+        padding: 15px 0px;
+    }
+    .navbar .right {
+        display: none;
+    }
+    /* 700px */
+     .product .pro-box {
+        grid-template-columns: 1fr 1fr;
+    }
+    /* pro-title */
+    .product .pro-title p {
+        width: 100%;
+    }
+    .product .pro-box {
+        grid-template-columns: 1fr;
+    }
+    .product{
+        padding: 0px 20px;
+    }
+    /* ------------pro-box------------------- */
+}
+@media (max-width:700px) {
+    .hero img {
+        height: 85%;
+        height: 45%;
+        background-color: blue;
+    }
+    .hero .btn button {
+        font-size: 9px;
+    }
+}
+@media (max-width:576px) {
+    .navbar {
+        justify-content: center;
+        padding: 15px 0px;
+    }
+    .navbar .logo {
+        display: none;
+    }
+}
